@@ -938,10 +938,10 @@ a {
     flex-direction: column;
   }
 
-  .project-links .btn {
+  .project-links .project-link {
     width: 100%;
     text-align: center;
-  }
+}
 
   .technology-category {
     width: 100%;
