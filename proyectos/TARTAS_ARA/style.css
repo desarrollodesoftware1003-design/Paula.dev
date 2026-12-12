@@ -1,3 +1,4 @@
+
 /* =========================
    RESET
 ========================= */
@@ -217,7 +218,7 @@ header {
 
 .hero-image img {
     width: 100%;
-    max-width: 450px;
+    max-width: 440px;
     height: 560px;
     aspect-ratio: 4 / 5;
     object-fit: cover;
@@ -235,6 +236,7 @@ header {
     padding: 100px 0;
 }
 
+
 /* =========================
    ENCABEZADO DE SECCIONES
 ========================= */
@@ -249,17 +251,13 @@ header {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto 50px;
-
     display: flex;
     align-items: flex-start;
     gap: 18px;
-
     padding: 30px 35px;
-
     background: #FFFDF9;
     border: 1px solid #DCC7A5;
     border-radius: 24px;
-
     box-shadow: 0 10px 30px rgba(106, 74, 66, 0.08);
 }
 
@@ -367,6 +365,7 @@ header {
     transform: translateY(-3px);
 }
 
+
 /* =========================
    GALERÍA COMPLETA
 ========================= */
@@ -380,49 +379,23 @@ header {
     width: 90%;
     max-width: 1200px;
     margin: 0 auto;
-
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
 }
 
+
 /* TARJETAS */
 
 .galeria-item {
     height: 430px;
-
     border-radius: 28px;
     overflow: hidden;
-
     background: var(--card-color);
-
     box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
-
-    /* Animación */
     opacity: 1;
     transform: translateY(0);
-
-    animation: aparecerGaleria .8s ease both;
-
     transition: transform .35s ease, box-shadow .35s ease;
-}
-
-/* DELAY DE CADA TARJETA */
-
-.galeria-item:nth-child(1) {
-    animation-delay: .1s;
-}
-
-.galeria-item:nth-child(2) {
-    animation-delay: .2s;
-}
-
-.galeria-item:nth-child(3) {
-    animation-delay: .3s;
-}
-
-.galeria-item:nth-child(4) {
-    animation-delay: .4s;
 }
 
 /* IMÁGENES */
@@ -432,9 +405,9 @@ header {
     height: 100%;
     object-fit: cover;
     display: block;
-
     transition: transform .4s ease;
 }
+
 
 /* HOVER */
 
@@ -447,10 +420,10 @@ header {
     transform: scale(1.05);
 }
 
-/* ANIMACIÓN */
+
+/* ANIMACIÓN GALERÍA */
 
 @keyframes aparecerGaleria {
-
     from {
         opacity: 0;
         transform: translateY(30px);
@@ -460,8 +433,8 @@ header {
         opacity: 1;
         transform: translateY(0);
     }
-
 }
+
 
 /* =========================
    PERSONALIZA
@@ -478,12 +451,18 @@ header {
     align-items: start;
 }
 
+
+/* FORMULARIO */
+
 .tarta-form {
     background: var(--card-color);
     padding: 40px;
     border-radius: 30px;
     border: 1px solid var(--border-color);
 }
+
+
+/* GRUPOS */
 
 .form-group {
     margin-bottom: 45px;
@@ -496,6 +475,9 @@ header {
     margin-bottom: 20px;
 }
 
+
+/* OPCIONES */
+
 .options-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -504,19 +486,14 @@ header {
 
 .option-card {
     position: relative;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     min-height: 65px;
     padding: 15px 20px;
-
     border: 1px solid var(--border-color);
     border-radius: 18px;
-
     background: var(--card-color);
-
     cursor: pointer;
     transition: .3s ease;
 }
@@ -535,7 +512,6 @@ header {
     flex-direction: column;
     align-items: flex-start;
     gap: 3px;
-
     font-family: 'Poppins', sans-serif;
     color: var(--text-color);
 }
@@ -575,14 +551,10 @@ header {
 .pedido-resumen {
     position: sticky;
     top: 30px;
-
     background: var(--card-color);
-
     padding: 35px;
-
     border-radius: 30px;
     border: 1px solid var(--border-color);
-
     box-shadow: 0 15px 35px rgba(77, 58, 52, .08);
 }
 
@@ -597,9 +569,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 14px 0;
-
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -617,23 +587,6 @@ header {
     border: none;
     border-top: 1px solid var(--border-color);
     margin: 25px 0;
-}
-
-.precio-final {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 25px;
-}
-
-.precio-final span {
-    color: #6d5c56;
-}
-
-.precio-final h2 {
-    font-family: 'Playfair Display', serif;
-    color: var(--primary-color);
-    font-size: 2rem;
 }
 
 
@@ -662,20 +615,14 @@ header {
 .field input {
     width: 100%;
     height: 52px;
-
     padding: 0 16px;
-
     border: 1px solid var(--border-color);
     border-radius: 14px;
-
     background: #FFFFFF;
     color: var(--text-color);
-
     font-family: 'Poppins', sans-serif;
     font-size: .95rem;
-
     outline: none;
-
     transition: .3s ease;
 }
 
@@ -692,10 +639,8 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 100%;
     min-height: 54px;
-
     text-align: center;
 }
 
@@ -707,22 +652,16 @@ header {
 .form-group textarea {
     width: 100%;
     min-height: 130px;
-
     padding: 16px;
-
     border: 1px solid #e5ddd8;
     border-radius: 18px;
-
     background: #fff;
     color: var(--text-color);
-
     font-family: inherit;
     font-size: 1rem;
     line-height: 1.6;
-
     resize: vertical;
     outline: none;
-
     transition: .3s;
 }
 
@@ -737,53 +676,97 @@ header {
 
 
 /* =========================
+   FOTO DE REFERENCIA
+========================= */
+
+.foto-referencia {
+    margin-top: 25px;
+    padding: 20px 22px;
+    background: #FBF7F4;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+}
+
+.foto-referencia label {
+    display: block;
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.foto-referencia small {
+    display: block;
+    color: #6d5c56;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   INFORMACIÓN DE PRECIOS
+========================= */
+
+.info-precio {
+    margin-top: 25px;
+    padding: 20px 22px;
+    background: #FBF7F4;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+}
+
+.info-precio p {
+    margin-bottom: 12px;
+    color: #6d5c56;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+.info-precio p:last-child {
+    margin-bottom: 0;
+}
+
+.info-precio strong {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+
+/* =========================
    FOOTER
 ========================= */
 
 .footer {
-    background: #f6e9e4;
+    background: #f9e9e3;
     color: var(--text-color);
-
     padding: 40px 8% 18px;
-
     border-top: 1px solid #eadbd7;
 }
 
 .footer-content {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
-
     gap: 50px;
-
     max-width: 1200px;
-
     margin: 0 auto;
 }
 
 .footer-brand h2 {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
-
     margin-bottom: 10px;
-
     color: var(--text-color);
 }
 
 .footer-brand p {
     max-width: 380px;
-
     margin: 0;
-
     color: #5f504b;
-
     line-height: 1.6;
 }
 
 .footer h3 {
     font-size: 1rem;
-
     margin-bottom: 15px;
-
     color: var(--secondary-color);
 }
 
@@ -791,15 +774,12 @@ header {
 .footer-contact {
     display: flex;
     flex-direction: column;
-
     gap: 8px;
 }
 
 .footer a {
-    color: #5f504b;
-
+    color: #564944;
     text-decoration: none;
-
     transition: .3s;
 }
 
@@ -814,21 +794,15 @@ header {
 
 .footer-bottom {
     max-width: 1200px;
-
     margin: 35px auto 0;
-
     padding-top: 15px;
-
     border-top: 1px solid #d6beb6;
-
     text-align: center;
 }
 
 .footer-bottom p {
     margin: 0;
-
     color: #75635d;
-
     font-size: .8rem;
 }
 
@@ -839,10 +813,10 @@ header {
 
 .reveal {
     opacity: 0;
-    transform: translateY(35px);
+    transform: translateY(25px);
     transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
+        opacity .7s ease,
+        transform .7s ease;
 }
 
 .reveal.active {
@@ -852,7 +826,53 @@ header {
 
 
 /* =========================
-   RESPONSIVE
+   ANIMACIÓN PERSONALIZA
+========================= */
+
+.tarta-form.reveal {
+    transition-delay: 0s;
+}
+
+.pedido-resumen.reveal {
+    transition-delay: 0s;
+}
+
+
+/* =========================
+   ACCESIBILIDAD
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal,
+    .reveal.active {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .galeria-item {
+        animation: none;
+    }
+
+    .galería-card,
+    .galería-card img,
+    .galeria-item,
+    .galeria-item img,
+    .cta-btn,
+    .secondary-btn,
+    .galería-btn,
+    .option-card {
+        transition: none;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE: TABLET
 ========================= */
 
 @media (max-width: 1000px) {
@@ -862,11 +882,9 @@ header {
     }
 
     .hero-content h1 {
-        font-family: 'Playfair Display', serif;
         font-size: 4.2rem;
         line-height: 1.10;
         font-weight: 700;
-        color: var(--text-color);
         margin-bottom: 25px;
     }
 
@@ -880,10 +898,15 @@ header {
 }
 
 
+/* =========================
+   RESPONSIVE: PERSONALIZA
+========================= */
+
 @media (max-width: 900px) {
 
     .personaliza-content {
         grid-template-columns: 1fr;
+        gap: 30px;
     }
 
     .pedido-resumen {
@@ -895,6 +918,10 @@ header {
     }
 }
 
+
+/* =========================
+   RESPONSIVE: MÓVIL
+========================= */
 
 @media (max-width: 750px) {
 
@@ -946,6 +973,10 @@ header {
     }
 }
 
+
+/* =========================
+   RESPONSIVE: MÓVIL PEQUEÑO
+========================= */
 
 @media (max-width: 600px) {
 
@@ -1021,77 +1052,71 @@ header {
     .aviso-pedido p {
         font-size: .95rem;
     }
+
+    .pedido-resumen {
+        padding: 25px;
+    }
 }
 
-/* ================================
-   ANIMACIÓN PERSONALIZA
-================================ */
+.cerrar-galeria {
+    position: fixed;
+    top: 130px;
+    right: 20px;
+    z-index: 1000;
 
-.personaliza-content.reveal {
-    opacity: 0;
-    transform: translateY(35px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+    color: #6A4A42;
+    border: 1px solid #E7DDD3;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 28px;
+    line-height: 1;
+
+    box-shadow: 0 3px 12px rgba(74, 56, 50, 0.10);
+    transition: background 0.25s, color 0.25s;
 }
 
-.personaliza-content.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
+.cerrar-galeria:hover {
+    background: #6A4A42;
+    color: #FFFFFF;
 }
 
-/* ================================
-   FOTO DE REFERENCIA
-================================ */
-
-/* =========================
-   FOTO DE REFERENCIA
-========================= */
-
-.foto-referencia {
-    margin-top: 25px;
-    padding: 20px 22px;
-    background: #FBF7F4;
-    border: 1px solid var(--border-color);
-    border-radius: 18px;
+.cerrar-galeria {
+    transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
-.foto-referencia label {
-    display: block;
-    color: var(--secondary-color);
-    font-weight: 600;
-    margin-bottom: 8px;
+.cerrar-galeria:hover {
+    transform: rotate(90deg) scale(1.1);
 }
 
-.foto-referencia small {
-    display: block;
-    color: #6d5c56;
-    font-size: .9rem;
-    line-height: 1.6;
+.cerrar-galeria:active {
+    transform: rotate(90deg) scale(0.9);
 }
 
-/* =========================
-   INFORMACIÓN DE PRECIOS
-========================= */
+@media (max-width: 768px) {
+    .cerrar-galeria {
+    position: fixed;
+    top: 130px;
+    right: 5px;
+    z-index: 1000;
 
-.info-precio {
-    margin-top: 25px;
-    padding: 20px 22px;
-    background: #FBF7F4;
-    border: 1px solid var(--border-color);
-    border-radius: 18px;
+    .cerrar-galeria {
+    transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
-.info-precio p {
-    margin-bottom: 12px;
-    color: #6d5c56;
-    font-size: .9rem;
-    line-height: 1.6;
+.cerrar-galeria:hover {
+    transform: rotate(90deg) scale(1.1);
 }
 
-.info-precio p:last-child {
-    margin-bottom: 0;
+.cerrar-galeria:active {
+    transform: rotate(90deg) scale(0.9);
 }
 
-.info-precio strong {
-    color: var(--secondary-color);
-    font-weight: 600;
+}
 }

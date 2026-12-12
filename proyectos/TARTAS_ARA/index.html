@@ -51,7 +51,7 @@
                 </div>
 
                 <div class="hero-image">
-                    <img src="img/tarta principal.png" alt="tarta-artesanal">
+                    <img src="img/tarta principal.webp" fetchpriority="high" loading="eager" alt="tarta-artesanal">
                 </div>
             </div>
         </section>
@@ -68,21 +68,20 @@
 
                 <div class="galería-grid">
 
-                    <div class="galería-card reveal">
-                        <img src="img/tarta1.png" alt="Tarta personalizada">
+                    <div class="galería-card">
+                        <img src="img/tarta1.webp" loading="eager" decoding="async" alt="Tarta personalizada">
                     </div>
 
-                    <div class="galería-card reveal">
-                        <img src="img/tarta2.png" alt="Tarta de celebración">
+                    <div class="galería-card">
+                        <img src="img/tarta2.webp" loading="eager" decoding="async" alt="Tarta de celebración">
                     </div>
 
-                    <div class="galería-card reveal">
-                        <img src="img/tarta3.png" alt="Tarta de matrimonio">
+                    <div class="galería-card">
+                        <img src="img/tarta3.webp" loading="eager" decoding="async" alt="Tarta de matrimonio">
                     </div>
                 </div>
 
-                <a href="galeria.html" class="galería-btn">Ver galería completa</a>
-
+                <a href="galeria.html" class="galería-btn" id="abrir-galeria">Ver toda la galería</a>
             </div>
         </section>
 
@@ -126,28 +125,33 @@
                                 <label class="option-card">
                                     <input type="radio" name="tamaño" value="pequeño" required>
                                     <span>
-                                        <strong>Pequeño</strong>
+                                        <strong>Mini</strong>
                                         <small>4-6 porciones</small>
                                     </span>
-                                    <b>27 €</b>
                                 </label>
 
                                 <label class="option-card">
                                     <input type="radio" name="tamaño" value="mediano">
                                     <span>
-                                        <strong>Mediano</strong>
-                                        <small>10-12 porciones</small>
+                                        <strong>Pequeño</strong>
+                                        <small>8-10 porciones</small>
                                     </span>
-                                    <b>45 €</b>
                                 </label>
 
                                 <label class="option-card">
                                     <input type="radio" name="tamaño" value="grande">
                                     <span>
+                                        <strong>Mediano</strong>
+                                        <small>12-15 porciones</small>
+                                    </span>
+                                </label>
+
+                                  <label class="option-card">
+                                    <input type="radio" name="tamaño" value="grande">
+                                    <span>
                                         <strong>Grande</strong>
                                         <small>20-25 porciones</small>
                                     </span>
-                                    <b>58 €</b>
                                 </label>
 
                                 <label class="option-card">
@@ -156,18 +160,15 @@
                                         <strong>Extra grande</strong>
                                         <small>30 porciones</small>
                                     </span>
-                                    <b>70 €</b>
                                 </label>
 
                             </div>
 
                             <div class="info-precio">
-                                <p><strong>¿Qué incluye el precio?</strong>
-                                    El precio indicado incluye el bizcocho, el relleno,
-                                    la decoración en crema y toppers no comestibles sencillos.</p>
+                                <p><strong>¿Cómo funciona el presupuesto?</strong>
+                                    Cada tarta se elabora de forma personalizada. El precio final dependerá del tamaño, los sabores, el relleno, la decoración y los detalles que elijas.</p>
 
-                                <p>La decoración extra, diseños especiales o detalles adicionales
-                                    pueden modificar el precio final según la complejidad del pedido.</p>
+                                <p>Envíanos tu pedido por WhatsApp y te confirmaremos el presupuesto antes de comenzar a prepararlo.</p>
 
                                 <p><strong>¿Tartas de 2 pisos o más?</strong>
                                     Consulta nuestro presupuesto personalizado.</p>
@@ -374,11 +375,6 @@
                         </div>
 
                         <br>
-
-                        <div class="precio-final">
-                            <span>Precio</span>
-                            <h2 id="precio-final">60 €</h2>
-                        </div>
 
                         <button type="button" class="cta-btn" id="btn-pedido">Encargar mi tarta</button>
 
